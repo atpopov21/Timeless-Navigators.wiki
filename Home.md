@@ -1,7 +1,7 @@
 <p align="center">
   <a href=" rel="noopener">
-  <img src="Images/Digita_logo.png" alt="Logo" width=25% height=25%>
-  <img src="Images/UVB_logo.png" alt="Logo" width=25% height=25%>
+  <img src="https://github.com/atpopov21/Timeless-Navigators/blob/main/Images/Digita_logoogo.png" alt="Logo" width=25% height=25%>
+  
   </a>
 </p>
 
